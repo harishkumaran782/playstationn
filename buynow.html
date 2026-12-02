@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/style.css">
+    <title>Document</title>
+</head>
+<style>
+    body {
+     background: url(./assets/images/Neon\ City\ Under\ Starry\ Skies.png) no-repeat scroll;
+    background-size: cover;
+    }
+</style>
+
+<body>
+<div class="form">
+     <!-- <img class="loginimg" src="./assets/images/Capture.PNG" alt=""> -->
+<h2 id="b">Buy Now</h2>
+        <label for="mobile"> Name</label>
+        <input type="text"placeholder="Enter your Name"  id="text1" > 
+       
+    
+        <label for="mobile" >Email</label>
+        <input type="text"  placeholder="Enter Your Email" id="text2"><br>
+
+        <label for="mobile">Phone Number</label>
+        <input type="text" placeholder="Enter your Number"  id="text3">
+
+       <button class="mrg" onclick="validation()">Submit</button>
+
+</div>
+<script>
+    function validation(){
+        let n1 = document.getElementById("text1").value;
+        let n2 = document.getElementById("text2").value;
+        let n3 = document.getElementById("text3").value;
+
+    alpha=/^[A-Za-z]+$/
+            email=/^[a-zA-Z0-9+_.-]+@[a-zA-Z0-9.-]+$/
+             number=/^([0-9]{5,})+$/
+
+            if(n1==""){
+                
+                alert("enter the name");
+
+            }
+
+           
+             if(n2==""){alert("enter the email");}
+             else if(!email.test(n2)){alert("use only correct email");}
+
+               if(n3==""){alert("enter the mobile");}
+             else if(!number.test(n3)){alert("enter 10 digit number");}
+
+             else{alert("Submitted Successfully");
+
+}}
+    
+    
+</script>
+
+
+
+
+    
+</body>
+</html> 

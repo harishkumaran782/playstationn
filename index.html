@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playwrite+BE+WAL+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+
+<style>
+    body{
+        background-color: white;
+    }
+</style>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .gamesec{ background: linear-gradient(90deg, #ff36a5, rgb(0, 204, 255) 70%); color: #fff; }
+    .scroller { position: relative; }
+    .scroller-track {
+      display: flex; gap: 1.25rem; overflow-x: auto;
+      scroll-snap-type: x mandatory; scroll-behavior: smooth;
+      padding: 0 .5rem 1rem; scrollbar-width: none;
+    }
+    .scroller-track::-webkit-scrollbar { display: none; }
+    .scroller-card { flex: 0 0 280px; scroll-snap-align: start ;}
+    .scroller-card img { height: 280px; object-fit: cover; border-radius: .75rem; }
+    .scroller-btn {
+      position: absolute; top: 150px; transform: translateY(-70%);
+      width: 40px; height: 40px; border-radius: 50%; z-index: 2;
+    }
+    .scroller-btn.prev { left: -25px; }
+    .scroller-btn.next { right: -25px;}
+
+    .scroller-card img{
+      cursor: pointer;
+      border: 1px solid white;
+   
+    }
+
+    .scroller-card:hover{
+      translate: transform(1.05);
+      
+
+
+    }
+   
+  </style>
+<body>
+ <nav class="navbar">
+    <img src="./assets/images/LOGO-removebg-preview.png" alt=""  width="170px" height="50px">
+   
+    <div class="links">
+    <a href="#ab">About</a>
+    <a href="#Skin">Skin</a>
+    <a href="#Games">Games</a>
+    <!-- <input  class="homebtn" type="button"  -->
+     <!-- value="🛒Buy Now" > -->
+      <a id="r" href="./buynow.html">🛒Buy Now</a>
+    </div>
+ </nav>
+ <!--  -->
+ <!-- hero -->
+
+    <div class="gta6">
+        <img class="heroimg" src="./assets/images/Neon Vice City GTA VI Banner (1).png" alt="" width="100%" height="50%">
+        <P class="tag">A new chapter in the Grand Theif Auto saga. <br> Bigger.Bolder.More alive than ever</P>
+          <a href="#Games"> <button class="yellow">Explore Now</button></a>
+          
+        </div>
+        </section>
+
+   <!-- about -->
+    <section id="ab"></section>
+    <section class="about">
+    <div class="about-content">
+        <h1>About PlayStation 5</h1>
+        <img src="./assets/images/61XnLG8ithL._SL1500_-removebg-preview.png" alt="" width="650px" height="550px" >
+        
+
+        <p class="aboutext">
+           Experience next-level gaming with the PlayStation 5 (PS5). Enjoy breathtaking 4K graphics, lightning-fast loading speeds, and incredibly smooth gameplay. Powered by advanced gaming technology, the PS5 delivers realistic visuals, immersive sound, and an unforgettable gaming experience. Discover a new world of entertainment with PlayStation 5..
+        </p>
+    
+
+        
+    </div>
+
+   
+</section>
+
+       <!-- skin -->
+        <section id="Skin"></section>
+         <div class="red">
+            <h1>Special Edition</h1>
+        <img src="./assets/images/825gb-ps5-standard-msm2-limited-edition-bundle-sony-no-original-imagtdtghsafq2vc.jpg" alt="">
+        <img src="./assets/images/Wolverine-Console-Hero-1.jpg" alt="">
+        <img src="./assets/images/PS5CONSOLE.jpg" alt="" >
+    </div>
+    <br>
+    <!-- games -->
+     <section id="Games"></section>
+     <div class="gamesec">
+    <div class="container py-5">
+    <h2 class="text-center fw-bold mb-5">Incredible PS5 games available now & coming soon</h2>
+
+    <div class="scroller">
+      <button class="btn btn-light scroller-btn prev" aria-label="Previous">&#8249;</button>
+      <button class="btn btn-light scroller-btn next" aria-label="Next">&#8250;</button>
+
+      <div class="scroller-track" id="track">
+        <div class="scroller-card">
+          <a href="https://www.ubisoft.com/en-us/game/assassins-creed"><img src="./assets/images/images.jpg " class="w-100" alt="" ></a>
+          
+          <h6 class="mt-3 mb-1">Assassin Creed</h6>
+          <small class="text-white-50">Assassin's Creed is a popular action-adventure video game franchise developed and published by Ubisoft. The series takes players on exciting journeys through different historical periods and fascinating locations around the world..</small>
+        </div>
+        <div class="scroller-card">
+         <a href="https://www.playstation.com/en-in/god-of-war/?srsltid=AYCX9vJ-rXnejzYQM1fdZKXhtWpELpUWEjTK3xdnDbUdo1fEhXK1QemY"> <img src="./assets/images/./god-of-war-ragnarok-store-art-01-10sep21 en.jpg" class="w-100" alt=""></a>
+          <h6 class="mt-3 mb-1">God of War</h6>
+          <small class="text-white-50">Fimbulwinter is underway.Kartos and Atreus must journey to each of the Nine Realms  in Search of answers as Agardian forces prepare for a prophesied battle that will end the world</small>
+        </div>
+        <div class="scroller-card">
+          <a href="https://www.playstation.com/en-in/games/grand-theft-auto-vi/?srsltid=AYCX9vKvltqq5jQPIgG3b0cI0AGTfGVEKm8vIMiQJeA5hA3a15fxEfMb"><img src="./assets/images/Grand-Theft-Auto-VI-packshot-01-19jun25 en.jpg" class="w-100" alt=""></a>
+          <h6 class="mt-3 mb-1">Grand Theft Auto (GTA)</h6>
+          <small class="text-white-50">Grand Theft Auto (GTA) is an action-adventure video game series developed by Rockstar Games. It offers an exciting open-world experience where players can explore massive cities, drive vehicles, complete missions, and experience thrilling adventures.</small>
+        </div>
+        <div class="scroller-card">
+         <a href="https://www.playstation.com/en-in/games/ghost-of-yotei/?srsltid=AYCX9vK12hav2SNZzNHd65MOJaAlT638vX0xBC2J2UvdGcu8MEzwyUWt"> <img src="./assets/images/Ghost-of-Yotei-packshot-01-en-27aug25.jpg" class="w-100" alt=""></a>
+          <h6 class="mt-3 mb-1">Ghost of Yōtei</h6>
+          <small class="text-white-50">Ghost of Yōtei is an action-adventure game developed by Sucker Punch Productions and published by Sony Interactive Entertainment, exclusively for PlayStation 5</small>
+        </div>
+        <div class="scroller-card">
+          <a href="https://www.playstation.com/en-in/games/marvels-spider-man-2/?srsltid=AYCX9vKTLBx1Zynu4bw3Qe9WUEsqaqtEktG8V9yE6MHN4oLgM6MA-Xjn"><img src="./assets/images/spider-man.jpg" class="w-100" alt=""></a>
+          <h6 class="mt-3 mb-1">Marvel's Spider Man 2</h6>
+          <small class="text-white-50"> Spider-men,Peter Parker and Miles Morales,return for an exciting new adventure in the critically accclaimed Marvel's Spider-Man franchise for PS5</small>
+         </div>
+
+ <div class="scroller-card">
+         <a href="https://www.playstation.com/en-in/games/marvels-wolverine/?srsltid=AYCX9vL9BGlAFptL4XEjNVjabHMcPDLrr12Sy42_uTOW89Z-hQVM5IUa"> <img src="./assets/images/wolverine-packshot-01-en-30sept25.webp" class="w-100" alt=""></a>
+          <h6 class="mt-3 mb-1">Ghost of Yōtei</h6>
+          <small class="text-white-50">Marvel's Wolverine is an upcoming action-adventure video game developed by Insomniac Games and published by Sony Interactive Entertainment for PlayStation 5.</small>
+        </div>
+
+        
+ <div class="scroller-card">
+          <a href="https://www.playstation.com/en-in/games/dragon-ball-z-kakarot/?srsltid=AYCX9vJPzCwipxG_jwJJNbF0NyGCdcwZwfHngQj--BjKZpba45dtMJbg"><img src="./assets/images/EwvOUbE32JQ4w0qpbKsMjSSv.avif" class="w-100" alt=""></a>
+          <h6 class="mt-3 mb-1">Dragon Ball </h6>
+          <small class="text-white-50">Dragon Ball Sparking! ZERO is an action-packed 3D fighting video game developed by Spike Chunsoft and published by Bandai Namco Entertainment. Based on the legendary Dragon Ball universe, the game features iconic characters such as Goku, Vegeta, Frieza, and many more..</small>
+        </div>
+
+                
+ <div class="scroller-card">
+         <a href="https://www.playstation.com/en-in/games/death-stranding-2-on-the-beach/?srsltid=AYCX9vK41zlrkVGZUdOU5edXur3ggL9S_iCRJak75mnomonQQutKH9h7"> <img src="./assets/images/death-stranding-2-product-picture-en-24July25.webp" class="w-100" alt=""></a>
+          <h6 class="mt-3 mb-1">Death Stranding 2</h6>
+          <small class="text-white-50">Death Stranding 2 On the Beach is an action-adventure video game developed by Kojima Productions and published by Sony Interactive Entertainment. The game follows Sam Porter Bridges on a mysterious journey through dangerous and unexplored environments, where he faces new challenges while attempting to reconnect humanity..</small>
+        </div>
+
+
+
+
+      </div>
+    </div>
+  </div>
+  </div>
+
+
+  <script>
+    const track = document.getElementById('track');
+    const step = () => track.querySelector('.scroller-card').offsetWidth + 20;
+    document.querySelector('.prev').onclick = () => track.scrollBy({ left: -step() });
+    document.querySelector('.next').onclick = () => track.scrollBy({ left: step() });
+  </script> 
+   
+  
+
+
+    
+
+</body>
+</html> 
